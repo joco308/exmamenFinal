@@ -9,7 +9,7 @@ const ejercicios = [
 
 export default function Page() {
   return (
-    <main className="bg-[#111113] min-h-screen">
+    <main className="bg-[#111113] min-h-screen w-500">
       <ListaEjercicios ejercicios={ejercicios} />
     </main>
   );
