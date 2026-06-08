@@ -7,9 +7,9 @@ const ejercicios = [
   { imagen: "/4.png", alt: "Levantamento terra", titulo: "Levantamento terra", series: 3, repeticiones: 12 },
 ];
 
-export default function Home() {
+export default function Page() {
   return (
-    <main className="p-4 bg-black min-h-screen">
+    <main className="bg-[#111113] min-h-screen">
       <ListaEjercicios ejercicios={ejercicios} />
     </main>
   );

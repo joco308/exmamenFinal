@@ -4,9 +4,9 @@ export default function BotonFlecha({onClick}){
     return(
         <button
             onClick={onClick}
-            className="text-white w-10 h-10 fext items-center justify-center text-x1 font-bold flex-shrink-0"
+            className="text-gray-500 text-2xl flex-shrink-0 bg-transparent border-none"
         >
-            |
+            ›
         </button>
     );
 }
