@@ -3,6 +3,7 @@ import TituloEjericio from "../atomos/TituloEjericio";
 import TituloSeries from "../atomos/TituloSeries";
 import BotonFlecha from "../atomos/BotonFlecha";
 
+
 export default function TarjetaEjericio({imagen, alt, titulo, series, repeticiones, onClick}){
     return(
         <div className="flex items-center bg-gray-800 border border-gray-700 p-3 gap-3">
